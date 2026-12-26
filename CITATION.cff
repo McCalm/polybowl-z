@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference or build upon the PolyBowl-Z architecture, please cite this specification."
+title: "PolyBowl-Z: Integer Tetrahedron Ensemble with Asymmetric Shift-Resonance — Pure-Integer 3D Polytope Architecture for Hardware-Invariant Real-Time Decision Systems"
+authors:
+  - family-names: "Heilos"
+    given-names: "Robin"
+    alias: "McCalm"
+version: "1.0.0-spec"
+date-released: "2026-12-26"
+keywords:
+  - pure-integer-neural-network
+  - piecewise-linear-integer-activation
+  - asymmetric-shift-resonance
+  - tetrahedron-polytope-ensemble
+  - zero-float
+  - hardware-invariant-inference
+  - causal-state-baton
+license: "CC-BY-NC-SA-4.0"
+repository-code: "https://github.com"
